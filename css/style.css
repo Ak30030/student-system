@@ -1,0 +1,136 @@
+
+    .body {
+      background-color: #f5faff;
+      background-image: url('images/img1.jpg'); 
+      background-repeat: no-repeat;
+      background-position: center ;
+      background-size: 150px;
+      min-height: 100vh;
+      padding-top:0px;
+    }
+
+    .navbar {
+      background-color: #003366;
+    }
+
+    .navbar-brand,
+    .nav-link {
+      color: white !important;
+    }
+
+    h1{
+      text-align:center;
+      color: #003366;
+      font-weight: bold;
+      margin-top: 30px;
+    }
+
+    p {
+      text-align: center;
+      font-size: 1.1rem;
+      color: #555;
+      max-width: 600px;
+      margin: 10px auto;
+    }
+
+    @media (max-width: 576px) {
+      body {
+        background-size: 100px;
+        padding-top: px;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+    }
+    @keyframes fadeIn {
+        from {opacity: 0; transform:translateY(20px);}
+        to{opacity: 1; transform: translateY(0);}
+    }
+    h1 p{
+        animation: fadeIn 1s ease-in-out forwards;
+        opacity: 0;
+    }
+    @keyframes slideDown{
+        from{
+            transform: translateY(-100%);}
+            to{transform:translateY(0)}
+        }
+    .navbar{
+        animation:slideDown 0.8s ease-out;
+    }
+    img{
+      
+  animation: pulse 2s infinite;
+
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); } 
+    }
+  .img-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+.small-img {
+  width: 150px;
+  height: auto;
+}
+.custom-form {
+  color:white;
+  max-width: 500px; 
+  margin: 50px auto; 
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  background-color: #003366;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+  padding: 30px
+
+}
+  #togglePassword {
+  color: #888;
+}
+#togglePassword:hover {
+  color: #000;
+}  
+     
+
+a{
+ text-decoration: none; 
+ color:white;  
+}
+h2{
+color: #ffffff; 
+text-align: center;
+}
+
+p3{
+color:white;
+margin-top:50px;
+}
+@media print{
+  body *{
+    visibility: hidden;
+  }
+  #registeredCourses, #registeredCourses * {
+    visibility: visible;
+  }
+
+  #registeredCourses {
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+  }
+}
